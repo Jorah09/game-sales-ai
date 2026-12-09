@@ -51,7 +51,7 @@ A data cleaning, exploration and baseline modelling project that looks at video 
 ## Files
 
 - `vgsales_cleaned.csv`, `reviews_cleaned.csv`, `platforms_cleaned.csv`, `all_data_merged.csv` - cleaned data
-- `platform_sales.png`, `genre_sales.png`, `yearly_trends.png` - charts
+
 
 ## Tech stack
 
